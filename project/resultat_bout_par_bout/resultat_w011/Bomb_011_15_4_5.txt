@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Bomb 
+form 01115.png
+scripter 011
+page 15
+row 4
+column 5
+size large

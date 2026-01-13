@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Accident 
+form 02303.png
+scripter 023
+page 03
+row 7
+column 6
+size large

@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Police 
+form 00210.png
+scripter 002
+page 10
+row 6
+column 2
+size medium

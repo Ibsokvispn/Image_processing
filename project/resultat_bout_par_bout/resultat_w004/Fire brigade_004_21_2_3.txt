@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Fire brigade 
+form 00421.png
+scripter 004
+page 21
+row 2
+column 3
+size medium

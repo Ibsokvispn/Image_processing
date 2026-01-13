@@ -1,0 +1,7 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Fire 
+form 02209.png
+scripter 022
+page 09
+row 6
+column 4

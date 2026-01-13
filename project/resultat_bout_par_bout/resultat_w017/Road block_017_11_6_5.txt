@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Road block 
+form 01711.png
+scripter 017
+page 11
+row 6
+column 5
+size medium

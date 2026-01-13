@@ -1,0 +1,36 @@
+# ---- CMake build directories ----
+project/build/
+project/build-*/
+project/cmake-build-*/
+project/*/cmake-build-*/
+
+# ---- CMake generated files ----
+project/CMakeFiles/
+project/**/CMakeFiles/
+project/generated/
+project/CMakeCache.txt
+project/**/CMakeCache.txt
+project/cmake_install.cmake
+project/**/cmake_install.cmake
+project/Makefile
+project/**/Makefile
+
+# ---- CMake API (.cmake) ----
+project/.cmake/
+project/**/.cmake/
+
+# ---- Object & binary files ----
+*.o
+*.o.d
+*.a
+*.out
+
+# ---- IDE files ----
+project/.idea/
+project/.vscode/
+
+# ---- macOS ----
+*.DS_Store
+
+# ---- Executable file ----
+project/Projet_OpenCV_CMake

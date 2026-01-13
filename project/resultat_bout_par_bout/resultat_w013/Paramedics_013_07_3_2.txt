@@ -1,0 +1,7 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Paramedics 
+form 01307.png
+scripter 013
+page 07
+row 3
+column 2

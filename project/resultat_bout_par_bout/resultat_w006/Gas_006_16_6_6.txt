@@ -1,0 +1,8 @@
+#projet TIV 2025-2026 groupe A BEUST_GRANGER_MERCIER_NITHIANANTHAM 
+label Gas 
+form 00616.png
+scripter 006
+page 16
+row 6
+column 6
+size small
